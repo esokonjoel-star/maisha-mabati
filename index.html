@@ -1,0 +1,966 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Maisha Mabati Mills Limited - Quality roofing sheets in Kenya.">
+<title>Maisha Mabati | Mabati For Life</title>
+
+<style>
+:root {
+  --navy: #102b50;
+  --blue: #174d85;
+  --red: #d92332;
+  --light: #f4f6f9;
+  --white: #ffffff;
+  --text: #283444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  padding: 9px 7%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+}
+
+header {
+  background: white;
+  padding: 17px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px #00000012;
+}
+
+.logo {
+  color: var(--navy);
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.logo span {
+  display: block;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+.menu-btn {
+  display: none;
+  background: var(--navy);
+  color: white;
+  border: 0;
+  padding: 9px 13px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 520px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #081e3aeb, #102b5085),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 13px 24px;
+  border-radius: 4px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.btn.secondary {
+  background: white;
+  color: var(--navy);
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  color: #687789;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.intro h2 {
+  font-size: 32px;
+  color: var(--navy);
+  margin-bottom: 15px;
+}
+
+.intro-visual {
+  min-height: 300px;
+  background: linear-gradient(135deg, #173c67, #b6c9df);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+.products {
+  background: var(--light);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px #0000000c;
+}
+
+.product-image {
+  height: 190px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #dbe5ef, #aabdd2);
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  padding: 15px;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-info h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  font-size: 14px;
+  color: #657386;
+  margin-bottom: 15px;
+}
+
+.product-price {
+  color: var(--red);
+  font-size: 20px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.product-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.product-controls label {
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.product-controls input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 4px;
+  border: 1px solid #d5dce5;
+  border-radius: 5px;
+}
+
+.order-summary {
+  background: white;
+  border: 1px solid #dce3ec;
+  border-radius: 9px;
+  padding: 22px;
+  margin-top: 30px;
+}
+
+.order-summary h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.order-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 14px;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 15px;
+  color: var(--navy);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.order-note {
+  font-size: 12px;
+  color: #687789;
+  margin-top: 10px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.why-card {
+  padding: 25px;
+  background: var(--light);
+  border-radius: 8px;
+}
+
+.why-card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.manufacturing {
+  background: var(--navy);
+  color: white;
+}
+
+.manufacturing h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.manufacturing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.factory-visual {
+  min-height: 280px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #52789f, #102b50);
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  text-align: center;
+  padding: 20px;
+}
+
+.contact {
+  background: var(--light);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-box {
+  background: white;
+  padding: 30px;
+  border-radius: 9px;
+}
+
+.contact-box h3 {
+  color: var(--navy);
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  margin-bottom: 12px;
+}
+
+form input, form textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border: 1px solid #d5dce5;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+form textarea {
+  min-height: 120px;
+}
+
+footer {
+  background: #091c33;
+  color: white;
+  padding: 45px 7% 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+footer h3 {
+  margin-bottom: 15px;
+}
+
+footer a {
+  display: block;
+  margin: 7px 0;
+  color: #d0d9e5;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff30;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.cart-count {
+  background: var(--red);
+  color: white;
+  border-radius: 20px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+@media(max-width: 850px) {
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 550px) {
+  .topbar {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 430px;
+    padding: 65px 6%;
+  }
+
+  .intro, .manufacturing-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid, .why-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>Maisha Mabati Mills Limited | Mabati For Life</span>
+  <span>Ruiru, Kenya | Quality Roofing Solutions</span>
+</div>
+
+<header>
+  <a href="#home" class="logo">
+    MAISHA MABATI
+    <span>MABATI FOR LIFE</span>
+  </a>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#manufacturing">Manufacturing</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#contact">Enquire <span class="cart-count" id="cartCount">0</span></a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Sheltering You Today & Tomorrow</h1>
+    <p>
+      High quality galvanized and colour steel roofing sheets
+      with a durable lifespan for a trusted shelter.
+    </p>
+    <a href="#products" class="btn">Explore Our Products</a>
+    <a href="#contact" class="btn secondary">Contact Us</a>
+  </div>
+</section>
+
+<section class="intro" id="about">
+  <div>
+    <h2>Maisha Mabati Mills Limited</h2>
+    <p>
+      Our vision is to supply building and construction materials
+      at affordable prices to the Kenyan population.
+    </p>
+    <br>
+    <p>
+      Our roofing products focus on durability, strength,
+      functionality and value for money, helping customers
+      build better homes.
+    </p>
+    <br>
+    <a href="#contact" class="btn">Talk to Our Team</a>
+  </div>
+
+  <div class="intro-visual">
+    <div class="intro-visual" style="padding:0; overflow:hidden;">
+  <img
+    src="images/metal_roofing_myths.jpeg"
+    alt="Maisha Mabati Roofing Sheets"
+    style="width:100%; height:100%; min-height:300px; object-fit:cover; border-radius:12px;"
+  >
+</div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-heading">
+    <h2>Our Products</h2>
+    <p>Explore our range of roofing sheets and solutions.</p>
+  </div>
+
+  <div class="product-grid">
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-COLOUR-BOX-PROFILE-300x300.webp"
+       alt="Maisha Colour Box Profile"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Colour Box Profile</h3>
+        <p>Strong and practical roofing profile.</p>
+        <div class="product-price">KSh 315 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length1" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity1" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(1)">Add to Enquiry</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-PREMIUM-TILE-300x300.webp"
+       alt="Maisha Premium Tile"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Premium Tile</h3>
+        <p>Elegant tile-style roofing solution.</p>
+        <div class="product-price">KSh 470 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length2" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity2" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(2)">Add to Enquiry</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-ROMAN-TILE-300x300.webp"
+       alt="Maisha Roman Tile"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Roman Tile</h3>
+        <p>Attractive roofing with a distinctive profile.</p>
+        <div class="product-price">KSh 415 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length3" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity3" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(3)">Add to Enquiry</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-COLOUR-11_3-PROFILE-300x300.webp"
+       alt="Maisha Colour 11/3 Profile"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Colour 11/3 Profile</h3>
+        <p>Coloured corrugated roofing sheets.</p>
+        <div class="product-price">KSh 310 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length4" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity4" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(4)">Add to Enquiry</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-ALU-ZINC-MABATI-11_3-300x300.webp"
+       alt="Maisha Alu-Zinc Mabati 11/3"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Alu-Zinc Mabati 11/3</h3>
+        <p>Galvanized roofing solution.</p>
+        <div class="product-price">KSh 290 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length5" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity5" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(5)">Add to Enquiry</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image" style="padding:0; overflow:hidden;">
+  <img src="images/MAISHA-TILE-300x300.webp"
+       alt="Maisha Tile"
+       style="width:100%;height:100%;object-fit:cover;">
+</div>
+      <div class="product-info">
+        <h3>Maisha Tile</h3>
+        <p>Roofing designed for modern construction.</p>
+        <div class="product-price">KSh 500 <small style="font-size:12px;color:#687789;">per metre</small></div>
+        <div class="product-controls">
+          <label>Length (metres)
+            <input type="number" id="length6" min="1" step="0.1" value="3">
+          </label>
+          <label>Quantity (sheets)
+            <input type="number" id="quantity6" min="1" step="1" value="1">
+          </label>
+        </div>
+        <button class="btn" type="button" onclick="addProduct(6)">Add to Enquiry</button>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="order-summary" id="orderSummary">
+    <h3>Your Enquiry Summary</h3>
+    <p id="emptyOrder">No products added yet. Choose a length and quantity, then add a product.</p>
+    <div id="orderItems"></div>
+    <div class="order-total">
+      <span>Estimated Total</span>
+      <span id="orderTotal">KSh 0</span>
+    </div>
+    <p class="order-note">The total is an estimate based on the displayed per-metre prices. Delivery and any additional charges are not included.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Why Choose Maisha Mabati?</h2>
+    <p>Quality, durability and value for your building project.</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <h3>Durability</h3>
+      <p>Roofing solutions designed for long-lasting performance.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Corrosion Resistance</h3>
+      <p>Products designed to resist corrosion.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Beautiful Finishes</h3>
+      <p>Different colours and profiles for different preferences.</p>
+    </div>
+
+    <div class="why-card">
+      <h3>Value for Money</h3>
+      <p>Roofing options for different construction budgets.</p>
+    </div>
+  </div>
+</section>
+
+<section class="manufacturing" id="manufacturing">
+  <div class="manufacturing-grid">
+    <div>
+      <h2>Our Manufacturing</h2>
+      <p>
+        Maisha Mabati Mills Limited began with galvanized
+        and coloured steel roofing sheets, focusing on
+        quality and affordable construction materials.
+      </p>
+      <br>
+      <p>
+        Our manufacturing story is built around producing
+        strong and functional roofing materials for the market.
+      </p>
+      <br>
+      <a href="#contact" class="btn secondary">Make an Enquiry</a>
+    </div>
+
+    <div class="factory-visual">
+      Manufacturing<br>Quality and Strength
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-heading">
+    <h2>Contact Us</h2>
+    <p>Get in touch with our team for product enquiries.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-box">
+      <h3>Reach Us</h3>
+      <p><strong>Email:</strong> sales@maishamabati.com</p>
+      <p><strong>Safaricom:</strong> +254 709 110 000</p>
+      <p><strong>Airtel:</strong> +254 756 020 000</p>
+      <p><strong>Location:</strong> Ruiru Kamiti Road, Ruiru, Kenya</p>
+      <p><strong>Postal Address:</strong> P.O. Box 33319-00600, Nairobi</p>
+    </div>
+
+    <div class="contact-box">
+      <h3>Send an Enquiry</h3>
+
+      <form id="enquiryForm">
+        <input type="text" id="customerName" placeholder="Your full name" required>
+        <input type="tel" id="customerPhone" placeholder="Phone number" required>
+        <input type="email" id="customerEmail" placeholder="Email address">
+        <textarea id="customerMessage" placeholder="Additional details (optional)"></textarea>
+        <button class="btn" type="submit">Submit Enquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>MAISHA MABATI</h3>
+      <p>Mabati For Life.</p>
+      <p>Quality roofing for generations.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#manufacturing">Manufacturing</a>
+      <a href="#products">Products</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>Our Products</h3>
+      <a href="#products">Colour Box Profile</a>
+      <a href="#products">Premium Tile</a>
+      <a href="#products">Roman Tile</a>
+      <a href="#products">Alu-Zinc</a>
+    </div>
+  </div>
+
+  <div class="copyright">
+    © 2026 Maisha Mabati Mills Limited. All rights reserved.
+  </div>
+</footer>
+
+<script>
+const productCatalog = {
+  1: { name: "Maisha Colour Box Profile", price: 315 },
+  2: { name: "Maisha Premium Tile", price: 470 },
+  3: { name: "Maisha Roman Tile", price: 415 },
+  4: { name: "Maisha Colour 11/3 Profile", price: 310 },
+  5: { name: "Maisha Alu-Zinc Mabati 11/3", price: 290 },
+  6: { name: "Maisha Tile", price: 500 }
+};
+
+let selectedProducts = [];
+
+function formatKsh(amount) {
+  return "KSh " + Math.round(amount).toLocaleString("en-KE");
+}
+
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("active");
+}
+
+function addProduct(id) {
+  const product = productCatalog[id];
+  const length = Number(document.getElementById("length" + id).value);
+  const quantity = Number(document.getElementById("quantity" + id).value);
+
+  if (!Number.isFinite(length) || length <= 0 ||
+      !Number.isInteger(quantity) || quantity <= 0) {
+    alert("Please enter a valid length and quantity.");
+    return;
+  }
+
+  const existing = selectedProducts.find(item => item.id === id);
+  if (existing) {
+    existing.length = length;
+    existing.quantity += quantity;
+  } else {
+    selectedProducts.push({
+      id,
+      name: product.name,
+      price: product.price,
+      length,
+      quantity
+    });
+  }
+
+  renderOrder();
+  document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+}
+
+function removeProduct(id) {
+  selectedProducts = selectedProducts.filter(item => item.id !== id);
+  renderOrder();
+}
+
+function renderOrder() {
+  const itemsContainer = document.getElementById("orderItems");
+  const emptyMessage = document.getElementById("emptyOrder");
+  const totalElement = document.getElementById("orderTotal");
+
+  itemsContainer.innerHTML = "";
+  let total = 0;
+
+  selectedProducts.forEach(item => {
+    const subtotal = item.price * item.length * item.quantity;
+    total += subtotal;
+
+    const row = document.createElement("div");
+    row.className = "order-line";
+
+    const details = document.createElement("span");
+    details.textContent = item.name + " — " + item.length +
+      "m × " + item.quantity + " sheet(s) × " + formatKsh(item.price) + "/m";
+
+    const amountWrap = document.createElement("span");
+    amountWrap.style.textAlign = "right";
+
+    const amount = document.createElement("strong");
+    amount.textContent = formatKsh(subtotal);
+
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = " Remove";
+    remove.style.border = "0";
+    remove.style.background = "none";
+    remove.style.color = "#d92332";
+    remove.style.cursor = "pointer";
+    remove.onclick = () => removeProduct(item.id);
+
+    amountWrap.appendChild(amount);
+    amountWrap.appendChild(remove);
+    row.appendChild(details);
+    row.appendChild(amountWrap);
+    itemsContainer.appendChild(row);
+  });
+
+  emptyMessage.style.display = selectedProducts.length ? "none" : "block";
+  totalElement.textContent = formatKsh(total);
+  document.getElementById("cartCount").textContent = selectedProducts.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
+}
+
+document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (selectedProducts.length === 0) {
+    alert("Please add at least one product to your enquiry before submitting.");
+    document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const email = document.getElementById("customerEmail").value.trim();
+  const extraMessage = document.getElementById("customerMessage").value.trim();
+
+  const total = selectedProducts.reduce(
+    (sum, item) => sum + item.price * item.length * item.quantity, 0
+  );
+
+  const lines = selectedProducts.map(item => {
+    const subtotal = item.price * item.length * item.quantity;
+    return item.name + "\n" +
+      item.length + " metres × " + item.quantity + " sheet(s) × " +
+      formatKsh(item.price) + "/metre = " + formatKsh(subtotal);
+  });
+
+  const whatsappMessage = [
+    "Hello Maisha Mabati, I would like to make an enquiry.",
+    "",
+    "Customer: " + name,
+    "Phone: " + phone,
+    "Email: " + (email || "Not provided"),
+    "",
+    "ORDER SUMMARY",
+    ...lines,
+    "",
+    "ESTIMATED TOTAL: " + formatKsh(total),
+    "",
+    "Additional details: " + (extraMessage || "None")
+  ].join("\n");
+
+  window.open(
+    "https://wa.me/254769898454?text=" + encodeURIComponent(whatsappMessage),
+    "_blank"
+  );
+});
+</script>
+
+</body>
+</html>
